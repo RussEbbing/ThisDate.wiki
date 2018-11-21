@@ -12,13 +12,14 @@ Since these releases focused on documentations and presentations.
 
 ### Known Issues
 
-1) Icon on Nuget is not work. Currently the icon is the default generic nuget icon.
-   -The like to the icon has be corrected 
-2) Few typos... 
+1) The icon on Nuget is not working. Currently the icon is the default generic nuget icon. If an icon is worth a thousand pulls then this seems a priority. I think we found the issue. To nab raw files from github one needs use "raw.github...." Makes sense.  If anybody know how to get this working let me know.
+2) Always s typos to fix. 
 
 
 ### What Next
 
-The source code already has code work for building Date/Time dimension tables. But this was built for a another project and has a limited feature set. We are planning to look at expanding this project.
+The source code already has code work for building Date/Time dimension tables. But this was originally built for another and is likely to specific. Will look at expanding this effort.
+
+We are looking to add a few more defined calendars. The effort here is not try to build every possible calendar as this is a no end effort. Rather, the point of this is to prove ThisDate addresses all the patterns needed to build every possible calendar. I may have a coworker from India who will build a typical calendar tor India.   
 
 -Russ
