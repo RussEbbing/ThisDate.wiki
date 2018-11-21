@@ -12,11 +12,16 @@ Since these releases focused on documentations and presentations.
 
 ### Known Issues
 
-1) The icon on Nuget is not working. Currently the icon is the default generic nuget icon. If an icon is worth a thousand pulls then this seems a priority. I think we found the issue. To nab raw files from github one needs use "raw.github...." Makes sense.  If anybody know how to get this working let me know.
-2) Always s typos to fix. 
+1) Only Core is supported! Need multi target framework support.
+
+2) If an icon is worth 1000 pulls, the icon on Nuget is not working! Currently the icon is the default generic nuget icon. If an icon is worth a thousand pulls then this seems a priority. I think we found the issue. To nab raw files from github one needs use "raw.github...." Makes sense.  If anybody know how to get this working let me know.
+
+3) Always s typos to fix. 
 
 
 ### What Next
+
+Implement multi-framework support. Currently only Core is supported, add .net Framework 4.x support. This is currently the number one task. 
 
 The source code already has code work for building Date/Time dimension tables. But this was originally built for another and is likely to specific. Will look at expanding this effort.
 
