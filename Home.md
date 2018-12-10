@@ -23,6 +23,8 @@ Since these releases focused on documentations and presentations.
 
 Implement multi-framework support. Currently only Core is supported, add .net Framework 4.x support. This is currently the number one task. 
 
+Considering signing the code.
+
 The source code already has code work for building Date/Time dimension tables. But this was originally built for another and is likely to specific. Will look at expanding this effort.
 
 We are looking to add a few more defined calendars. The effort here is not try to build every possible calendar as this is a no end effort. Rather, the point of this is to prove ThisDate addresses all the patterns needed to build every possible calendar. I may have a coworker from India who will build a typical calendar tor India.   
