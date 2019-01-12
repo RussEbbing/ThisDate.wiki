@@ -2,31 +2,33 @@
 
 Welcome to the ThisDate wiki!
 
-### News, Status, and Updates
+## News, Status, and Updates
 
+##### January 2019 ThisDate meets multi-target Frameworks
+*    Net Standard 2.0
+*    Net Core App 2.2, 2.0
+*    Net Framework 4.7.2, 4.6, 4.5
+
+Add ThisDate's logo, thank you Chandler for the art! 
+
+
+##### November 2019 Initial Release
 We just released! Babies here!
   Released to GitHub October 30, 2018
   Released to Nuget November 18, 2018
 
-Since these releases focused on documentations and presentations.
-
-### Known Issues
-
-1) Only Core is supported! Need multi target framework support.
-
-2) If an icon is worth 1000 pulls, the icon on Nuget is not working! Currently the icon is the default generic nuget icon. If an icon is worth a thousand pulls then this seems a priority. I think we found the issue. To nab raw files from github one needs use "raw.github...." Makes sense.  If anybody know how to get this working let me know.
-
-3) Always s typos to fix. 
-
 
 ### What Next
 
-Implement multi-framework support. Currently only Core is supported, add .net Framework 4.x support. This is currently the number one task. 
+##### Add more defined calendars
+Perhaps Canada, Mexico, India, Ukraine. However the objective is not to attempt to build every possible calendar for every possible country and corporation in the world. Rather this effort is to prove out, or seek out weaknesses ThisDate's pattern configuration algorithms.  
 
-Considering signing the code.
+##### Considering a digital signature
+$$$, kinda hard to explain away spending money on a cert for a non-developer spouses.
 
-The source code already has code work for building Date/Time dimension tables. But this was originally built for another and is likely to specific. Will look at expanding this effort.
+##### Date/Time Dimension table generator?
+ThisDate can build a ridiculously detailed date and time tables of 68 or so columns. In fact this functionality is already available in the GitHub repository. This project however was never thought to go open source and so will likely need code usability work to be done before it is presented on NuGet.    
 
-We are looking to add a few more defined calendars. The effort here is not try to build every possible calendar as this is a no end effort. Rather, the point of this is to prove ThisDate addresses all the patterns needed to build every possible calendar. I may have a coworker from India who will build a typical calendar tor India.   
 
+I am always open for ideas, thoughts, improvements, or offer help.
 -Russ
