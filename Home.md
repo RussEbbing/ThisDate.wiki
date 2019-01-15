@@ -4,15 +4,30 @@ Welcome to the ThisDate wiki!
 
 ## News, Status, and Updates
 
-##### January 2019 ThisDate meets multi-target Frameworks
+### January 2019 
+
+##### ThisDate meets multi-target Frameworks
 *    Net Standard 2.0
 *    Net Core App 2.2, 2.0
 *    Net Framework 4.7.2, 4.6, 4.5
 
-Add ThisDate's logo, thank you Chandler for the art! 
+##### Add ThisDate's logo, thank you Chandler for the art! 
 
+##### Add simple convenience method: 
+public DateTime ToLastTick(this DateTime date)
+{
+   return date.Date.AddDays(1).AddTick(-1);
+}
 
-##### November 2019 Initial Release
+example: 
+var date = date.Now.ToLastTick();    // DateTime to the last tick of Now.
+
+var findRegiterDate = getSomeDate();
+var r = Dates.Where(s => s.CreateDateTime.IsBetweenEqual(registerDate.Date, registerDate.ToLastTick()); 
+// Returns all records on the same date as findRegiterDate.
+    
+
+### November 2019 Initial Release
 We just released! Babies here!
   Released to GitHub October 30, 2018
   Released to Nuget November 18, 2018
