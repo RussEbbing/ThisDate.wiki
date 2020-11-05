@@ -6,7 +6,7 @@ Welcome to the ThisDate wiki!
 
 ### November 2020
 
-Between my day job, home modelling projects, and diding from COVID-19, I never expected to be away this long. 
+Between my day job, home modelling projects, and hiding from COVID-19, I never expected to be away this long. 
 Winter is setting in and the days are getting shorter so I am expecting to have time to update this library.  
 
 A few things on the list already:
