@@ -9,15 +9,19 @@ Welcome to the ThisDate wiki!
 Between my day job, home modelling projects, and hiding from COVID-19, I never expected to be away this long. 
 Winter is setting in and the days are getting shorter so I am expecting to have time to update this library.  
 
-A few things on the list already:
+A few things on the list:
 * Upgrade solution from Visual Studio 2017 t0 2019
-* Upgrade from NetStandard 2.0 to 3.1
+* Upgrade from NetStandard 2.0 to 3.1 (latest)
 * Update dependencies
-* Investigate suggestion, investigate one bug fix, (I only got one).
-* Add Canadian Government calendar, I live in the Motor City area so Canada is just over the river. 
-* Maybe look at a calendar across the pond.
-* I've heard India's calendar can get tricky, maybe there?
-* Add or update code for building Date/Time dimension tables which is what started this project.  
+* Investigate suggestion, bug fixes if any. (I only got one).
+* Add more test cases
+* Add Canadian Government calendar, I live in SE Michigan so Canada is just the river. Toronto is assume!
+* Mexico? I used to work in the motor industry, I have friends I miss in Mexico.  
+* Maybe look at a calendar across the pond towards Europe?
+* I've heard India's calendar is tricky, maybe there?
+==> The reason for all the new calendars is to find missing patterns in the library.
+
+* Add or update code for building Date/Time dimension tables which is what started this project in the first place.  
 
 Send ideas, bugs, thoughts to RussEbbing@gmail.com
 
