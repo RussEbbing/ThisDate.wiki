@@ -22,6 +22,7 @@ A few things on the list:
 ==> The reason for all the new calendars is to find missing patterns in the library.
 
 * Add or update code for building Date/Time dimension tables which is what started this project in the first place.  
+* Add target for Framework 4.8 to www.nuget.org.
 
 Send ideas, bugs, thoughts to RussEbbing@gmail.com
 
