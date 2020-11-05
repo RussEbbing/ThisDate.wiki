@@ -4,6 +4,24 @@ Welcome to the ThisDate wiki!
 
 ## News, Status, and Updates
 
+### November 2020
+
+Between my day job, home modelling projects, and diding from COVID-19, I never expected to be away this long. 
+Winter is setting in and the days are getting shorter so I am expecting to have time to update this library.  
+
+A few things on the list already:
+* Upgrade solution from Visual Studio 2017 t0 2019
+* Upgrade from NetStandard 2.0 to 3.1
+* Update dependencies
+* Investigate suggestion, investigate one bug fix, (I only got one).
+* Add Canadian Government calendar, I live in the Motor City area so Canada is just over the river. 
+* Maybe look at a calendar across the pond.
+* I've heard India's calendar can get tricky, maybe there?
+* Add or update code for building Date/Time dimension tables which is what started this project.  
+
+Send ideas, bugs, thoughts to RussEbbing@gmail.com
+
+
 ### January 2019 
 
 ##### ThisDate meets multi-target Frameworks
